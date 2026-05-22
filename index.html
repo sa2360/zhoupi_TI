@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>粥PTI 博士人格测试</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero" id="intro-screen">
+        <div class="hero-copy">
+          <p class="eyebrow">Rhodes Personality Index</p>
+          <h1>粥PTI 博士人格测试</h1>
+          <p class="lead">
+            用 20 道情境题判断你在泰拉大陆的游玩倾向：剧情、强度、抽卡、抄作业、基建、肉鸽和长草状态都会被纳入计算。
+          </p>
+          <div class="hero-actions">
+            <button class="primary-btn" id="start-btn" type="button">开始测试</button>
+            <button class="ghost-btn" id="preview-btn" type="button">查看维度</button>
+          </div>
+        </div>
+        <div class="signal-panel" aria-label="测试维度预览">
+          <div class="radar-mark"></div>
+          <div class="signal-row">
+            <span>剧情沉浸</span>
+            <strong>LORE</strong>
+          </div>
+          <div class="signal-row">
+            <span>强度计算</span>
+            <strong>META</strong>
+          </div>
+          <div class="signal-row">
+            <span>即兴抽卡</span>
+            <strong>SPARK</strong>
+          </div>
+          <div class="signal-row">
+            <span>理性规划</span>
+            <strong>PLAN</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="dimension-dock" id="dimension-dock" aria-label="粥PTI 四项维度">
+        <article>
+          <span>L / M</span>
+          <h2>剧情党 vs 强度党</h2>
+          <p>偏向沉浸叙事与角色关系，或偏向数值、泛用性和关卡效率。</p>
+        </article>
+        <article>
+          <span>X / P</span>
+          <h2>XP抽卡 vs 规划抽卡</h2>
+          <p>为心动干员立刻冲池，或围绕限定、井和资源曲线精算。</p>
+        </article>
+        <article>
+          <span>A / R</span>
+          <h2>作业党 vs 凹图党</h2>
+          <p>重视稳定复现攻略，或享受自己排轴、试错和极限通关。</p>
+        </article>
+        <article>
+          <span>B / C</span>
+          <h2>基建狂魔 vs 长草咸鱼</h2>
+          <p>上线清单明确、产能不空转，或按心情回罗德岛巡逻。</p>
+        </article>
+      </section>
+
+      <section class="test-card hidden" id="test-screen" aria-live="polite">
+        <div class="test-topbar">
+          <div>
+            <p class="eyebrow">Question <span id="question-index">01</span> / 20</p>
+            <h2 id="question-title"></h2>
+          </div>
+          <div class="progress-ring" aria-hidden="true">
+            <span id="progress-text">0%</span>
+          </div>
+        </div>
+        <div class="progress-track">
+          <div id="progress-bar"></div>
+        </div>
+        <div class="answers" id="answers"></div>
+        <div class="nav-row">
+          <button class="ghost-btn" id="back-btn" type="button">上一题</button>
+          <button class="ghost-btn" id="reset-btn" type="button">重置</button>
+        </div>
+      </section>
+
+      <section class="result-layout hidden" id="result-screen">
+        <article class="result-main">
+          <p class="eyebrow">Your ZhouPTI Type</p>
+          <h2 id="result-code"></h2>
+          <h3 id="result-title"></h3>
+          <p id="result-summary"></p>
+          <div class="tag-row" id="result-tags"></div>
+          <div class="result-actions">
+            <button class="primary-btn" id="share-btn" type="button">复制结果</button>
+            <button class="ghost-btn" id="retake-btn" type="button">重新测试</button>
+          </div>
+        </article>
+        <aside class="score-panel">
+          <h2>维度倾向</h2>
+          <div id="score-bars"></div>
+        </aside>
+        <article class="insight-card">
+          <h2>博士画像</h2>
+          <ul id="profile-list"></ul>
+        </article>
+        <article class="insight-card">
+          <h2>游玩建议</h2>
+          <ul id="advice-list"></ul>
+        </article>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
